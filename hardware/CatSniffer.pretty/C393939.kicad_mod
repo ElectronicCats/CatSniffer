@@ -6,7 +6,7 @@
 	(property "Reference" "P1"
 		(at -0.155 2.48 180)
 		(layer "F.SilkS")
-		(uuid "9714fffb-2f73-4fdb-9c05-24b43350e484")
+		(uuid "96baa745-b358-4cfb-ab1c-451f3267aa93")
 		(effects
 			(font
 				(size 1 1)
@@ -17,7 +17,7 @@
 	(property "Value" "USB_C_Plug_USB2.0"
 		(at 9.7 -0.9 180)
 		(layer "F.Fab")
-		(uuid "7e9fbb1f-b7f6-4872-ad1e-6bb8483312ac")
+		(uuid "48d55115-b2d2-437c-bb2f-70200a329895")
 		(effects
 			(font
 				(size 1 1)
@@ -29,7 +29,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "b42980d8-c203-4fb3-9e7b-c6aea248ea56")
+		(uuid "18de5d2c-cd48-4fb8-9de3-2d2135b4da72")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -41,7 +41,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "dea52fa5-6ba4-4f96-8270-4c24a550b66d")
+		(uuid "20f1cae2-86c7-45e7-8b17-256399b3c6f9")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -104,7 +104,7 @@
 	(duplicate_pad_numbers_are_jumpers no)
 	(fp_line
 		(start -5 0)
-		(end -5 6.75)
+		(end -5 5.28)
 		(stroke
 			(width 0.15)
 			(type solid)
@@ -113,17 +113,7 @@
 		(uuid "b7199d9b-bebb-4100-9ad3-c2bd31e21d65")
 	)
 	(fp_line
-		(start -5 6.75)
-		(end 5 6.75)
-		(stroke
-			(width 0.15)
-			(type solid)
-		)
-		(layer "F.SilkS")
-		(uuid "16a9ae8c-3ad2-439b-8efe-377c994670c7")
-	)
-	(fp_line
-		(start 5 6.75)
+		(start 5 5.28)
 		(end 5 0)
 		(stroke
 			(width 0.15)
@@ -132,20 +122,28 @@
 		(layer "F.SilkS")
 		(uuid "770ad51a-7219-4633-b24a-bd20feb0a6c5")
 	)
-	(pad "" thru_hole circle
+	(fp_line
+		(start -5 6.75)
+		(end 5 6.75)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "16a9ae8c-3ad2-439b-8efe-377c994670c7")
+	)
+	(pad "" np_thru_hole circle
 		(at -2.89 0.5)
 		(size 0.65 0.65)
 		(drill 0.65)
 		(layers "*.Cu" "*.Mask")
-		(remove_unused_layers no)
 		(uuid "bd065eaf-e495-4837-bdb3-129934de1fc7")
 	)
-	(pad "" thru_hole circle
+	(pad "" np_thru_hole circle
 		(at 2.89 0.5)
 		(size 0.65 0.65)
 		(drill 0.65)
 		(layers "*.Cu" "*.Mask")
-		(remove_unused_layers no)
 		(uuid "5bcace5d-edd0-4e19-92d0-835e43cf8eb2")
 	)
 	(pad "A1" smd rect

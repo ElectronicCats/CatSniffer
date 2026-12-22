@@ -6,7 +6,7 @@
 	(property "Reference" "J1"
 		(at 5.08 -6.35 180)
 		(layer "F.SilkS")
-		(uuid "52a0e0b1-a99c-4317-b450-ffaafd4a5aa1")
+		(uuid "92dfd335-0b89-4724-8be9-93fd9abda355")
 		(effects
 			(font
 				(size 1 1)
@@ -18,11 +18,11 @@
 	(property "Value" "Antenna"
 		(at 5.392 6.084 180)
 		(layer "F.SilkS")
-		(uuid "f876daeb-5ed6-4c94-b4d3-ed4cfbc33b8f")
+		(uuid "da1f6a6e-5f8b-41f4-911b-efa40d677951")
 		(effects
 			(font
-				(size 0.77216 0.77216)
-				(thickness 0.077216)
+				(size 0.8 0.8)
+				(thickness 0.1)
 			)
 			(justify left top)
 		)
@@ -31,7 +31,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "a8ed31e3-005b-43ce-90b7-652e221a4527")
+		(uuid "8f064276-5193-4b24-9458-d1becdb43ff1")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -43,7 +43,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "bcf2af03-b77e-4247-9da7-930dca338b8a")
+		(uuid "d754fcf4-41c8-4a05-b8f7-a8ae760da685")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -102,7 +102,7 @@
 	(property ki_fp_filters "*BNC* *SMA* *SMB* *SMC* *Cinch*")
 	(sheetname "/")
 	(sheetfile "CatSniffer.kicad_sch")
-	(attr through_hole)
+	(attr smd)
 	(duplicate_pad_numbers_are_jumpers no)
 	(fp_poly
 		(pts

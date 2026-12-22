@@ -1,0 +1,29 @@
+(version 1)
+
+# U8 (CC1352) thermal vias are 0.2 mm by footprint design; the rest of the board stays at 0.3 mm
+(rule "U8 thermal vias"
+	(constraint hole_size (min 0.2mm))
+	(condition "A.memberOfFootprint('U8')"))
+
+# P1 (USB-C plug) locating pegs, manufacturer land pattern
+(rule "P1 locating pegs"
+	(constraint hole_clearance (min 0.17mm))
+	(condition "A.memberOfFootprint('P1') && B.memberOfFootprint('P1')"))
+
+# Reference designators are 0.5 mm on this board
+(rule "Small silkscreen text"
+	(constraint text_height (min 0.5mm))
+	(condition "A.Layer == 'F.Silkscreen' || A.Layer == 'B.Silkscreen'"))
+
+# These pads also reach GND through a track, so one thermal spoke is enough
+(rule "GND pads with track"
+	(constraint min_resolved_spokes 1)
+	(condition "A.memberOfFootprint('U5') || A.memberOfFootprint('C14') || A.memberOfFootprint('C39')"))
+
+# Mounting holes: keep the original distance from the screws to GND (0.3 mm) and to the +3V3 plane (0.4 mm)
+(rule "Mounting holes"
+	(constraint hole_clearance (min 0.3mm))
+	(condition "A.Type == 'Pad' && A.memberOfFootprint('REF**')"))
+(rule "Mounting holes to +3V3"
+	(constraint hole_clearance (min 0.4mm))
+	(condition "A.Type == 'Pad' && A.memberOfFootprint('REF**') && B.NetName == '+3V3'"))

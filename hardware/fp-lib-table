@@ -1,5 +1,3 @@
 (fp_lib_table
   (lib (name CatSniffer)(type KiCad)(uri ${KIPRJMOD}/CatSniffer.pretty)(options "")(descr ""))
-  (lib (name Connectors)(type KiCad)(uri ${KIPRJMOD}/CatSniffer.pretty)(options "")(descr "Alias of CatSniffer.pretty: C393939 (P1)"))
-  (lib (name bast-wan)(type KiCad)(uri ${KIPRJMOD}/CatSniffer.pretty)(options "")(descr "Alias of CatSniffer.pretty: SMA_EDGE (J1)"))
 )

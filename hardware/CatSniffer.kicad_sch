@@ -15146,7 +15146,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Crystal:Crystal_SMD_2012-2Pin_2.0x1.2mm"
+		(property "Footprint" "CatSniffer:Crystal_SMD_2012-2Pin_2.0x1.2mm"
 			(at 50.8 264.16 0)
 			(effects
 				(font
@@ -15251,7 +15251,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "CatSniffer:C_0603_1608Metric"
 			(at 40.64 258.775 0)
 			(effects
 				(font
@@ -15365,7 +15365,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "CatSniffer:C_0603_1608Metric"
 			(at 40.64 272.745 0)
 			(effects
 				(font
@@ -15594,7 +15594,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Inductor_SMD:L_0603_1608Metric"
+		(property "Footprint" "CatSniffer:L_0603_1608Metric"
 			(at 46.99 101.092 90)
 			(effects
 				(font
@@ -15699,7 +15699,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "CatSniffer:C_0603_1608Metric"
 			(at 112.065 49.53 0)
 			(effects
 				(font
@@ -15804,7 +15804,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "CatSniffer:C_0603_1608Metric"
 			(at 143.815 50.8 0)
 			(effects
 				(font
@@ -16287,7 +16287,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+		(property "Footprint" "CatSniffer:C_0402_1005Metric"
 			(at 67.005 111.76 0)
 			(effects
 				(font
@@ -16466,7 +16466,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+		(property "Footprint" "CatSniffer:C_0402_1005Metric"
 			(at 79.705 111.76 0)
 			(effects
 				(font
@@ -16580,7 +16580,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+		(property "Footprint" "CatSniffer:C_0402_1005Metric"
 			(at 91.135 111.76 0)
 			(effects
 				(font
@@ -16694,7 +16694,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "CatSniffer:C_0603_1608Metric"
 			(at 102.565 111.76 0)
 			(effects
 				(font
@@ -16799,7 +16799,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+		(property "Footprint" "CatSniffer:C_0402_1005Metric"
 			(at 115.265 111.76 0)
 			(effects
 				(font
@@ -17171,7 +17171,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Inductor_SMD:L_0603_1608Metric"
+		(property "Footprint" "CatSniffer:L_0603_1608Metric"
 			(at 171.45 104.14 0)
 			(effects
 				(font
@@ -17285,7 +17285,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "CatSniffer:C_0603_1608Metric"
 			(at 181.305 113.03 0)
 			(effects
 				(font
@@ -17390,7 +17390,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+		(property "Footprint" "CatSniffer:C_0402_1005Metric"
 			(at 197.815 111.76 0)
 			(effects
 				(font
@@ -17504,7 +17504,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+		(property "Footprint" "CatSniffer:C_0402_1005Metric"
 			(at 210.515 111.76 0)
 			(effects
 				(font
@@ -17813,7 +17813,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Crystal:Crystal_SMD_3225-4Pin_3.2x2.5mm"
+		(property "Footprint" "CatSniffer:Crystal_SMD_3225-4Pin_3.2x2.5mm"
 			(at 29.21 154.94 0)
 			(effects
 				(font
@@ -17924,7 +17924,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "CatSniffer:C_0603_1608Metric"
 			(at 60.655 200.66 0)
 			(effects
 				(font
@@ -18094,7 +18094,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "bast-wan:SMA_EDGE"
+		(property "Footprint" "CatSniffer:SMA_EDGE"
 			(at 570.23 67.31 0)
 			(effects
 				(font
@@ -18430,7 +18430,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-23-5"
+		(property "Footprint" "CatSniffer:SOT-23-5"
 			(at 132.08 43.815 0)
 			(effects
 				(font
@@ -19368,7 +19368,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "CatSniffer:C_0603_1608Metric"
 			(at 37.795 165.1 0)
 			(effects
 				(font
@@ -19473,7 +19473,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "CatSniffer:C_0603_1608Metric"
 			(at 22.555 165.1 0)
 			(effects
 				(font
@@ -19644,7 +19644,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "CatSniffer:C_0603_1608Metric"
 			(at 232.41 167.945 0)
 			(effects
 				(font
@@ -19750,7 +19750,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "CatSniffer:C_0603_1608Metric"
 			(at 232.105 171.45 0)
 			(effects
 				(font
@@ -19855,7 +19855,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_0603_1608Metric_Pad1.05x0.95mm_HandSolder"
+		(property "Footprint" "CatSniffer:LED_0603_1608Metric_Pad1.05x0.95mm_HandSolder"
 			(at 431.8 113.03 90)
 			(effects
 				(font
@@ -19958,7 +19958,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "CatSniffer:R_0603_1608Metric"
 			(at 431.8 120.65 0)
 			(effects
 				(font
@@ -20128,7 +20128,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+		(property "Footprint" "CatSniffer:C_0402_1005Metric"
 			(at 50.495 191.77 0)
 			(effects
 				(font
@@ -20240,7 +20240,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "CatSniffer:R_0603_1608Metric"
 			(at 51.308 175.26 90)
 			(effects
 				(font
@@ -20410,7 +20410,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_0603_1608Metric_Pad1.05x0.95mm_HandSolder"
+		(property "Footprint" "CatSniffer:LED_0603_1608Metric_Pad1.05x0.95mm_HandSolder"
 			(at 441.96 113.03 90)
 			(effects
 				(font
@@ -20513,7 +20513,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "CatSniffer:R_0603_1608Metric"
 			(at 441.96 120.65 0)
 			(effects
 				(font
@@ -20683,7 +20683,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_0603_1608Metric_Pad1.05x0.95mm_HandSolder"
+		(property "Footprint" "CatSniffer:LED_0603_1608Metric_Pad1.05x0.95mm_HandSolder"
 			(at 20.32 232.41 90)
 			(effects
 				(font
@@ -20786,7 +20786,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "CatSniffer:R_0603_1608Metric"
 			(at 20.32 240.03 0)
 			(effects
 				(font
@@ -21021,7 +21021,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "CatSniffer:C_0603_1608Metric"
 			(at 540.715 175.26 0)
 			(effects
 				(font
@@ -21125,7 +21125,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Inductor_SMD:L_0603_1608Metric"
+		(property "Footprint" "CatSniffer:L_0603_1608Metric"
 			(at 544.83 166.37 0)
 			(effects
 				(font
@@ -21237,7 +21237,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Connectors:C393939"
+		(property "Footprint" "CatSniffer:C393939"
 			(at 36.83 49.53 0)
 			(effects
 				(font
@@ -21375,7 +21375,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "CatSniffer:C_0603_1608Metric"
 			(at 534.67 165.405 0)
 			(effects
 				(font
@@ -21480,7 +21480,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "CatSniffer:C_0603_1608Metric"
 			(at 553.415 175.26 0)
 			(effects
 				(font
@@ -21583,7 +21583,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Jumper:SolderJumper-3_P1.3mm_Bridged12_RoundedPad1.0x1.5mm_NumberLabels"
+		(property "Footprint" "CatSniffer:SolderJumper-3_P1.3mm_Bridged12_RoundedPad1.0x1.5mm_NumberLabels"
 			(at 551.18 200.66 0)
 			(effects
 				(font
@@ -21830,7 +21830,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "CatSniffer:R_0603_1608Metric"
 			(at 53.34 39.37 0)
 			(effects
 				(font
@@ -21935,7 +21935,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "CatSniffer:R_0603_1608Metric"
 			(at 59.69 41.91 0)
 			(effects
 				(font
@@ -22235,7 +22235,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Fuse:Fuse_0805_2012Metric_Pad1.15x1.40mm_HandSolder"
+		(property "Footprint" "CatSniffer:Fuse_0805_2012Metric_Pad1.15x1.40mm_HandSolder"
 			(at 57.15 34.29 0)
 			(effects
 				(font
@@ -22338,7 +22338,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_DFN_QFN:QFN-24-1EP_4x4mm_P0.5mm_EP2.65x2.65mm"
+		(property "Footprint" "CatSniffer:QFN-24-1EP_4x4mm_P0.5mm_EP2.65x2.65mm"
 			(at 334.01 194.31 0)
 			(effects
 				(font
@@ -22746,7 +22746,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "CatSniffer:R_0603_1608Metric"
 			(at 528.32 200.66 0)
 			(effects
 				(font
@@ -22852,7 +22852,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "CatSniffer:C_0603_1608Metric"
 			(at 521.97 203.2 0)
 			(effects
 				(font
@@ -23023,7 +23023,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_0603_1608Metric_Pad1.05x0.95mm_HandSolder"
+		(property "Footprint" "CatSniffer:LED_0603_1608Metric_Pad1.05x0.95mm_HandSolder"
 			(at 452.12 111.76 90)
 			(effects
 				(font
@@ -23126,7 +23126,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "CatSniffer:R_0603_1608Metric"
 			(at 452.12 120.65 0)
 			(effects
 				(font
@@ -23424,7 +23424,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "CatSniffer:C_0603_1608Metric"
 			(at 373.38 167.64 0)
 			(effects
 				(font
@@ -23529,7 +23529,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "CatSniffer:C_0603_1608Metric"
 			(at 379.73 167.64 0)
 			(effects
 				(font
@@ -23634,7 +23634,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Inductor_SMD:L_0603_1608Metric"
+		(property "Footprint" "CatSniffer:L_0603_1608Metric"
 			(at 386.08 167.64 0)
 			(effects
 				(font
@@ -23738,7 +23738,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "CatSniffer:R_0603_1608Metric"
 			(at 539.75 185.42 0)
 			(effects
 				(font
@@ -23844,7 +23844,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "CatSniffer:C_0603_1608Metric"
 			(at 534.67 187.96 0)
 			(effects
 				(font
@@ -24079,7 +24079,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Crystal:Crystal_SMD_2520-4Pin_2.5x2.0mm"
+		(property "Footprint" "CatSniffer:Crystal_SMD_2520-4Pin_2.5x2.0mm"
 			(at 292.1 224.79 0)
 			(effects
 				(font
@@ -24385,7 +24385,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "CatSniffer:C_0603_1608Metric"
 			(at 298.45 181.61 0)
 			(effects
 				(font
@@ -24618,7 +24618,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Inductor_SMD:L_0603_1608Metric"
+		(property "Footprint" "CatSniffer:L_0603_1608Metric"
 			(at 359.41 191.77 0)
 			(effects
 				(font
@@ -24723,7 +24723,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "CatSniffer:C_0603_1608Metric"
 			(at 368.3 195.58 0)
 			(effects
 				(font
@@ -24958,7 +24958,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "CatSniffer:C_0603_1608Metric"
 			(at 363.22 171.45 0)
 			(effects
 				(font
@@ -25193,7 +25193,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-363_SC-70-6"
+		(property "Footprint" "CatSniffer:SOT-363_SC-70-6"
 			(at 509.27 184.15 0)
 			(effects
 				(font
@@ -25319,7 +25319,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "CatSniffer:C_0603_1608Metric"
 			(at 508 65.075 0)
 			(effects
 				(font
@@ -25424,7 +25424,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "CatSniffer:C_0603_1608Metric"
 			(at 513.08 76.505 0)
 			(effects
 				(font
@@ -25529,7 +25529,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "CatSniffer:C_0603_1608Metric"
 			(at 514.35 70.155 0)
 			(effects
 				(font
@@ -25826,7 +25826,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "CatSniffer:C_0603_1608Metric"
 			(at 556.26 66.345 0)
 			(effects
 				(font
@@ -25992,7 +25992,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_DFN_QFN:VQFN-48-1EP_7x7mm_P0.5mm_EP5.15x5.15mm_ThermalVias"
+		(property "Footprint" "CatSniffer:VQFN-48-1EP_7x7mm_P0.5mm_EP5.15x5.15mm_ThermalVias"
 			(at 93.98 217.17 0)
 			(effects
 				(font
@@ -26368,7 +26368,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Connector:Tag-Connect_TC2030-IDC-NL_2x03_P1.27mm_Vertical"
+		(property "Footprint" "CatSniffer:Tag-Connect_TC2030-IDC-NL_2x03_P1.27mm_Vertical"
 			(at 198.12 224.79 0)
 			(effects
 				(font
@@ -26522,7 +26522,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+		(property "Footprint" "CatSniffer:C_0402_1005Metric"
 			(at 283.21 130.81 0)
 			(effects
 				(font
@@ -26702,7 +26702,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+		(property "Footprint" "CatSniffer:C_0402_1005Metric"
 			(at 295.91 90.17 0)
 			(effects
 				(font
@@ -26817,7 +26817,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+		(property "Footprint" "CatSniffer:C_0402_1005Metric"
 			(at 391.16 130.81 0)
 			(effects
 				(font
@@ -26932,7 +26932,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+		(property "Footprint" "CatSniffer:C_0402_1005Metric"
 			(at 340.36 130.81 0)
 			(effects
 				(font
@@ -27242,7 +27242,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+		(property "Footprint" "CatSniffer:C_0402_1005Metric"
 			(at 321.31 130.81 0)
 			(effects
 				(font
@@ -27680,7 +27680,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+		(property "Footprint" "CatSniffer:R_0402_1005Metric"
 			(at 307.34 35.56 0)
 			(effects
 				(font
@@ -28838,7 +28838,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+		(property "Footprint" "CatSniffer:C_0402_1005Metric"
 			(at 360.68 130.81 0)
 			(effects
 				(font
@@ -29015,7 +29015,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Crystal:Crystal_SMD_3225-4Pin_3.2x2.5mm"
+		(property "Footprint" "CatSniffer:Crystal_SMD_3225-4Pin_3.2x2.5mm"
 			(at 290.83 86.36 0)
 			(effects
 				(font
@@ -29388,7 +29388,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+		(property "Footprint" "CatSniffer:C_0402_1005Metric"
 			(at 419.1 58.42 0)
 			(effects
 				(font
@@ -29627,7 +29627,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+		(property "Footprint" "CatSniffer:C_0402_1005Metric"
 			(at 370.84 130.81 0)
 			(effects
 				(font
@@ -29808,7 +29808,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_DFN_QFN:QFN-56-1EP_7x7mm_P0.4mm_EP3.2x3.2mm"
+		(property "Footprint" "CatSniffer:QFN-56-1EP_7x7mm_P0.4mm_EP3.2x3.2mm"
 			(at 339.09 67.31 0)
 			(effects
 				(font
@@ -30079,7 +30079,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+		(property "Footprint" "CatSniffer:C_0402_1005Metric"
 			(at 292.1 130.81 0)
 			(effects
 				(font
@@ -30193,7 +30193,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+		(property "Footprint" "CatSniffer:C_0402_1005Metric"
 			(at 285.75 90.17 0)
 			(effects
 				(font
@@ -30308,7 +30308,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+		(property "Footprint" "CatSniffer:C_0402_1005Metric"
 			(at 302.26 130.81 0)
 			(effects
 				(font
@@ -30595,7 +30595,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+		(property "Footprint" "CatSniffer:C_0402_1005Metric"
 			(at 350.52 130.81 0)
 			(effects
 				(font
@@ -30772,7 +30772,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+		(property "Footprint" "CatSniffer:R_0402_1005Metric"
 			(at 307.34 40.64 0)
 			(effects
 				(font
@@ -30887,7 +30887,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+		(property "Footprint" "CatSniffer:R_0402_1005Metric"
 			(at 425.45 34.29 0)
 			(effects
 				(font
@@ -31002,7 +31002,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+		(property "Footprint" "CatSniffer:C_0402_1005Metric"
 			(at 381 130.81 0)
 			(effects
 				(font
@@ -31247,7 +31247,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+		(property "Footprint" "CatSniffer:C_0402_1005Metric"
 			(at 330.2 130.81 0)
 			(effects
 				(font
@@ -31359,7 +31359,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+		(property "Footprint" "CatSniffer:R_0402_1005Metric"
 			(at 308.61 85.09 0)
 			(effects
 				(font
