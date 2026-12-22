@@ -38,3 +38,6 @@ hardware/CatSniffer-backups/
 **.pyc
 __pycache__/
 __pycache__/**
+
+# Local file history
+.history/
