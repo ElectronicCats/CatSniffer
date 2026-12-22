@@ -7651,7 +7651,7 @@
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
-			(property "Reference" "U10"
+			(property "Reference" "U"
 				(at -0.635 10.16 0)
 				(effects
 					(font
@@ -7659,7 +7659,7 @@
 					)
 				)
 			)
-			(property "Value" "~"
+			(property "Value" "SKY13317-373LF"
 				(at -0.635 7.62 0)
 				(effects
 					(font
@@ -7667,7 +7667,7 @@
 					)
 				)
 			)
-			(property "Footprint" ""
+			(property "Footprint" "CatSniffer:SKY13317-373LF"
 				(at 0 0 0)
 				(effects
 					(font
@@ -7843,6 +7843,24 @@
 						)
 					)
 					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 0 -12.7 90)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "9"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -30549,7 +30567,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "CatSniffer:SKY13317-373LF"
 			(at 538.48 72.39 0)
 			(effects
 				(font
@@ -30618,10 +30636,78 @@
 		(pin "8"
 			(uuid "9d3c73af-31bd-4c0f-8168-41501ca53064")
 		)
+		(pin "9"
+			(uuid "f88686ac-3a0f-415e-aadb-99d60e67500a")
+		)
 		(instances
 			(project "CatSniffer"
 				(path "/6e68f0cd-800e-4167-9553-71fc59da1eeb"
 					(reference "U10")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 538.48 85.09 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "87876810-d73f-43d9-9685-217b25ba0a2b")
+		(property "Reference" "#PWR0105"
+			(at 538.48 91.44 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 538.48 88.9 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 538.48 85.09 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 538.48 85.09 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 538.48 85.09 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "38ffa04e-cf3c-4036-a69b-1e1491b6cbd3")
+		)
+		(instances
+			(project "CatSniffer"
+				(path "/6e68f0cd-800e-4167-9553-71fc59da1eeb"
+					(reference "#PWR0105")
 					(unit 1)
 				)
 			)
