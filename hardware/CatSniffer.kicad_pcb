@@ -9,8 +9,8 @@
 	(paper "A4")
 	(title_block
 		(title "Cat-Stick")
-		(date "2021-06-23")
-		(rev "v3.2")
+		(date "2026-12-23")
+		(rev "V3.4")
 		(company "Electronic Cats")
 		(comment 1 "Eduardo Contreras")
 	)

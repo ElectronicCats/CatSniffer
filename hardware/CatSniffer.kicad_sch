@@ -6,8 +6,8 @@
 	(paper "A2")
 	(title_block
 		(title "CatSniffer")
-		(date "2021-04-11")
-		(rev "2.0")
+		(date "2026-12-23")
+		(rev "V3.4")
 		(company "ElectronicCats")
 		(comment 3 "Edgar Herrera")
 		(comment 4 "Andres Sabas")
