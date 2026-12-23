@@ -21828,13 +21828,13 @@
 		(uuid "32be7458-e122-4640-8485-e4281d75cda4")
 		(at 156.5 109.375 180)
 		(property "Reference" "U10"
-			(at 0 15.5 180)
+			(at 0 -1.875 0)
 			(unlocked yes)
 			(layer "F.SilkS")
 			(uuid "9e20bbbe-ff9d-481b-9a8e-31433187b3b7")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.5 0.5)
 					(thickness 0.1)
 				)
 			)
