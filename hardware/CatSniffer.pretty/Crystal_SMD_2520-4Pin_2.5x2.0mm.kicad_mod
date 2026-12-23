@@ -1,0 +1,329 @@
+(footprint "Crystal_SMD_2520-4Pin_2.5x2.0mm"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "SMD Crystal SERIES SMD2520/4 http://www.newxtal.com/UploadFiles/Images/2012-11-12-09-29-09-776.pdf, 2.5x2.0mm^2 package")
+	(tags "SMD SMT crystal")
+	(property "Reference" "Y3"
+		(at 1.288747 -1.916295 0)
+		(layer "F.SilkS")
+		(uuid "062a9b54-e22f-413f-8dd0-a3c497429c79")
+		(effects
+			(font
+				(size 0.5 0.5)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Value" "32Mhz"
+		(at 0 2.2 0)
+		(layer "F.Fab")
+		(uuid "eeac0e70-3a4b-4c9f-a0b9-58bdf4cd6d6b")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" "https://datasheet.lcsc.com/lcsc/1810171117_Seiko-Epson-Q24FA20H0021700_C255969.pdf"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "878883e3-7bed-4b6b-971d-fc9b5863bd4d")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "572c70f0-0a6a-4361-b42c-53f8c5f40bb2")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "LCSC#" "C255969"
+		(at 110.719422 -55.267715 315)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "9f657a45-2971-4121-b1ba-e281e2aaf3a8")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Remplazos" ""
+		(at 110.719422 -55.267715 315)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "80f97045-856b-4a69-b642-70443dcc8ba2")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "manf#" "Q24FA20H0021700"
+		(at 110.719422 -55.267715 315)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "89ca5e2d-2431-4fe8-8d81-df05f62138c3")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "provedor" "LCSC"
+		(at 110.719422 -55.267715 315)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "76908819-2373-4110-afaa-b907904eb753")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property ki_fp_filters "Crystal*")
+	(sheetname "/")
+	(sheetfile "CatSniffer.kicad_sch")
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -1.65 -1.4)
+		(end -1.65 1.4)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "96ef76a5-90c3-4767-98ba-2b61887e28d3")
+	)
+	(fp_line
+		(start -1.65 1.4)
+		(end 1.65 1.4)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "51cc007a-3378-4ce3-909c-71e94822f8d1")
+	)
+	(fp_line
+		(start -1.7 -1.5)
+		(end -1.7 1.5)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "5576cd03-3bad-40c5-9316-1d286895d52a")
+	)
+	(fp_line
+		(start -1.7 1.5)
+		(end 1.7 1.5)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "1cacb878-9da4-41fc-aa80-018bc841e19a")
+	)
+	(fp_line
+		(start 1.7 -1.5)
+		(end -1.7 -1.5)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "aa23bfe3-454b-4a2b-bfe1-101c747eb84e")
+	)
+	(fp_line
+		(start 1.7 1.5)
+		(end 1.7 -1.5)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "4ce9470f-5633-41bf-89ac-74a810939893")
+	)
+	(fp_line
+		(start -1.25 -0.900001)
+		(end -1.15 -1)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "83184391-76ed-44f0-8cd0-01f89f157bdb")
+	)
+	(fp_line
+		(start -1.25 0.900001)
+		(end -1.25 -0.900001)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "966ee9ec-860e-45bb-af89-30bda72b2032")
+	)
+	(fp_line
+		(start -1.249999 0)
+		(end -0.25 1)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "db6412d3-e6c3-4bdd-abf4-a8f55d56df31")
+	)
+	(fp_line
+		(start -1.15 -1)
+		(end 1.15 -1)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "58390862-1833-41dd-9c4e-98073ea0da33")
+	)
+	(fp_line
+		(start -1.15 1)
+		(end -1.25 0.900001)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "247ebffd-2cb6-4379-ba6e-21861fea3913")
+	)
+	(fp_line
+		(start 1.15 -1)
+		(end 1.25 -0.900001)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "9208ea78-8dde-4b3d-91e9-5755ab5efd9a")
+	)
+	(fp_line
+		(start 1.15 1)
+		(end -1.15 1)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "94d24676-7ae3-483c-8bd6-88d31adf00b4")
+	)
+	(fp_line
+		(start 1.25 -0.900001)
+		(end 1.25 0.900001)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "1bf7d0f9-0dcf-4d7c-b58c-318e3dc42bc9")
+	)
+	(fp_line
+		(start 1.25 0.900001)
+		(end 1.15 1)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "e45aa7d8-0254-4176-afd9-766820762e19")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "1de61170-5337-44c5-ba28-bd477db4bff1")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.09)
+			)
+		)
+	)
+	(pad "1" smd rect
+		(at -0.875 0.7)
+		(size 1.15 1)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(clearance 0.01)
+		(uuid "3a1a39fc-8030-4c93-9d9c-d79ba6824099")
+	)
+	(pad "2" smd rect
+		(at 0.875 0.7)
+		(size 1.15 1)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(clearance 0.01)
+		(uuid "49b5f540-e128-4e08-bb09-f321f8e64056")
+	)
+	(pad "3" smd rect
+		(at 0.875 -0.7)
+		(size 1.15 1)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "dd70858b-2f9a-4b3f-9af5-ead3a9ba57e9")
+	)
+	(pad "4" smd rect
+		(at -0.875 -0.7)
+		(size 1.15 1)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(clearance 0.01)
+		(uuid "000b46d6-b833-4804-8f56-56d539f76d09")
+	)
+	(embedded_fonts no)
+	(model "${KICAD10_3DMODEL_DIR}/Crystal.3dshapes/Crystal_SMD_2520-4Pin_2.5x2.0mm.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+	(model "${KICAD10_3DMODEL_DIR}/Crystal.3dshapes/Crystal_SMD_3225-4Pin_3.2x2.5mm.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+	(model "${KICAD10_3DMODEL_DIR}/Crystal.3dshapes/Crystal_SMD_3225-4Pin_3.2x2.5mm.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)
